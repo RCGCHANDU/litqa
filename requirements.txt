@@ -1,0 +1,5 @@
+PyMuPDF==1.27.1
+sentence-transformers==5.2.3
+llama-cpp-python==0.3.16
+numpy==2.4.2
+torch==2.10.0

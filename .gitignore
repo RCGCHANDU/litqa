@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Test/lint caches
+.pytest_cache/
+.mypy_cache/
+.pyre/
+
+# Data files (user-specific, not versioned)
+knowledge_base.db
+models/*.gguf
+papers/*.pdf
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

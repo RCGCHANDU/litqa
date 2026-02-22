@@ -1,0 +1,15 @@
+{
+  "site_package_search_strategy": "all",
+  "source_directories": [
+    "."
+  ],
+  "search_path": [
+    ".",
+    "./venv/lib/python3.12/site-packages"
+  ],
+  "python_version": "3.12",
+  "strict": false,
+  "exclude": [
+    "venv/.*"
+  ]
+}
